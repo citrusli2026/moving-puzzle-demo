@@ -1,3 +1,66 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">咔哒动物木拼</string>
+    <string name="home_subtitle">挑一块喜欢的木头动物拼一拼</string>
+    <string name="stamp_album_label">印章柜</string>
+    <string name="parent_corner_label">家长角</string>
+    <string name="stamps_count_format">已收集 %1$d / %2$d 枚木章</string>
+
+    <string name="animal_fox_zh">小狐狸</string>
+    <string name="animal_fox_en">Fox</string>
+    <string name="animal_panda_zh">小熊猫</string>
+    <string name="animal_panda_en">Panda</string>
+    <string name="animal_lion_zh">小狮子</string>
+    <string name="animal_lion_en">Lion</string>
+    <string name="animal_whale_zh">小蓝鲸</string>
+    <string name="animal_whale_en">Whale</string>
+
+    <string name="difficulty_4">4片</string>
+    <string name="difficulty_6">6片</string>
+    <string name="difficulty_9">9片</string>
+    <string name="difficulty_4_desc">简单入门</string>
+    <string name="difficulty_6_desc">进阶挑战</string>
+    <string name="difficulty_9_desc">木拼达人</string>
+
+    <string name="cd_back_home">长按返回动物木盒</string>
+    <string name="cd_peek_image">按住查看原图</string>
+    <string name="cd_tidy_tray">整理散落木块</string>
+    <string name="cd_rotate_hint">轻点木块旋转</string>
+    <string name="hold_to_exit_tip">长按返回木盒</string>
+    <string name="rotate_mode_tip">点一下转一转</string>
+    <string name="tap_place_tip">拖进凹槽或点选放置</string>
+    <string name="peek_button_label">看原图</string>
+    <string name="tidy_button_label">整理</string>
+    <string name="pieces_left_format">剩 %1$d 块</string>
+
+    <string name="win_title">拼好啦！</string>
+    <string name="win_stamp_earned">获得 %1$s · %2$s 木质印章</string>
+    <string name="win_time_format">用时 %1$d 秒</string>
+    <string name="action_play_again">再拼一次</string>
+    <string name="action_next_animal">下一只动物</string>
+    <string name="action_back_toybox">回到木盒</string>
+
+    <string name="album_title">木质印章展柜</string>
+    <string name="album_subtitle">每完成一个难度都会盖上一枚动物木章</string>
+    <string name="album_empty_hint">还没有盖到印章，快去拼一只吧！</string>
+    <string name="album_best_time_format">最快 %1$ds</string>
+    <string name="album_play_now">去拼图</string>
+
+    <string name="parent_gate_title">家长验证</string>
+    <string name="parent_gate_subtitle">请算出答案进入设置</string>
+    <string name="parent_gate_wrong">再算一次试试哦</string>
+    <string name="parent_settings_title">家长角设置</string>
+    <string name="setting_sound">木块音效与琶音</string>
+    <string name="setting_sound_desc">拿起、旋转与落槽的温润木头声</string>
+    <string name="setting_haptics">触感微振动</string>
+    <string name="setting_haptics_desc">拼块咔哒嵌合时的轻柔震感</string>
+    <string name="setting_hint">闲置光晕提示</string>
+    <string name="setting_hint_desc">停留 8 秒后轻柔闪烁一块提示</string>
+    <string name="setting_rotation">90° 旋转挑战</string>
+    <string name="setting_rotation_desc">适合 5–6 岁，轻点木块旋转方向</string>
+    <string name="setting_free_board">无底槽自由模式</string>
+    <string name="setting_free_board_desc">隐藏底板虚影，仅保留轮廓外框</string>
+    <string name="setting_reset">清空全部印章记录</string>
+    <string name="setting_reset_confirm">确认清空</string>
+    <string name="action_done">完成</string>
+    <string name="action_cancel">取消</string>
 </resources>

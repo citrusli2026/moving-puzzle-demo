@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "咔哒动物木拼",
+  "description": "专为4-6岁儿童设计的蒙台梭利木质动物凹凸拼图游戏，纯离线无广告，配有温暖木块音效与动物印章展柜。",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
